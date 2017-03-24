@@ -20,6 +20,8 @@
 
 [Литература](https://learn.fmi.uni-sofia.bg/mod/page/view.php?id=83677)
 
+[Курса в сайта на ФМИ](https://store.fmi.uni-sofia.bg/fmi/or/tex.htm). Тук е почти същата информация като в Moodle.
+
 ## Други:
 
 [LaTeX wiki](https://en.wikibooks.org/wiki/LaTeX)
