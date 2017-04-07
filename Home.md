@@ -22,7 +22,7 @@
 
 [Курса в сайта на ФМИ](https://store.fmi.uni-sofia.bg/fmi/or/tex.htm). Тук е почти същата информация като в Moodle.
 
-[Инструкции за курсовия проект](https://learn.fmi.uni-sofia.bg/pluginfile.php/136445/mod_resource/content/1/tv2sample.pdf)
+[Инструкции за курсовия проект](https://learn.fmi.uni-sofia.bg/pluginfile.php/136445/mod_resource/content/1/tv2sample.pdf) Качени са и в /project/.
 
 ## Други:
 
